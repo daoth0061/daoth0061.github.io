@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dao Tran studies test-time scaling, reinforcement learning, and robot manipulation at Qualcomm AI Research in Hanoi.">
+  <title>Dao Tran · Robot Learning</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="#top">Dao Tran</a>
+      <a href="#research">Research</a>
+      <a href="#papers">Papers</a>
+      <a class="nav-cv" href="assets/Dao_Tran_CV.pdf">CV <small>PDF</small></a>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside aria-label="Researcher profile">
+      <img class="portrait" src="assets/dao-tran.jpg" width="180" height="220" alt="Portrait of Dao Tran">
+      <h1>Dao Tran</h1>
+      <p class="role">AI Research Resident<br><strong>Qualcomm AI Research</strong></p>
+      <p class="location">Hanoi, Vietnam</p>
+      <a class="cv-button" href="assets/Dao_Tran_CV.pdf">Curriculum vitae <small>PDF</small></a>
+      <a class="profile-link" href="mailto:tranhuudao08@gmail.com">tranhuudao08@gmail.com</a>
+      <a class="profile-link" href="https://openreview.net/profile?id=~Dao_Tran1">OpenReview profile</a>
+    </aside>
+    <main id="main">
+      <section aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>I’m an AI Research Resident at <strong>Qualcomm AI Research</strong> in Hanoi, where I work with Tung Pham, Hung Bui, and Dinh Phung. My full name is Dao Tran Huu, and I publish as Dao Tran. I am completing my bachelor’s degree in Data Science and Artificial Intelligence at Hanoi University of Science and Technology, where Khoat Than advised my research on diffusion models.</p>
+        <p>I’m applying for a PhD in robotics for Fall 2027. I want to build robots that can learn a new workspace from a few demonstrations and use the time before a movement to consider more than one way to act.</p>
+      </section>
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research interests</h2>
+        <p>I study <strong>test-time scaling</strong> and <strong>reinforcement learning</strong>. My inference algorithms revisit promising partial solutions when an early score is misleading. My training algorithms distribute credit across successful strategies so that a model still has useful alternatives to explore.</p>
+        <div class="project">
+          <h3>Teaching a robot policy in a new workspace</h3>
+          <p>In my ongoing project, I use motion from simulated actions to guide a world model built around real demonstrations. This lets me compare possible movements from the same starting point. I also derived a training rule for a vision-language-action policy that accepts a teacher’s suggested movement only when the student can benefit from it.</p>
+        </div>
+      </section>
+      <section id="papers" aria-labelledby="papers-title">
+        <h2 id="papers-title">Research papers</h2>
+        <p class="legend">An asterisk indicates equal contribution.</p>
+        <article>
+          <h3>BRIDGE: Invariant Segment Rejuvenation for Diverse Diffusion Test-Time Scaling</h3>
+          <p class="authors"><strong>Dao Tran</strong>, Khoat Than</p>
+          <p class="venue">Accepted to AAAI 2027 · Main Technical Track</p>
+          <p>Regenerating part of a denoising trajectory after selection recovers variation among samples in both image and language generation.</p>
+        </article>
+        <article>
+          <h3><a href="https://openreview.net/forum?id=BYc0nnzEwy">Beyond the Frontier: Stochastic Backtracking for Efficient Test-Time Scaling</a></h3>
+          <p class="authors"><strong>Dao Tran*</strong>, Duc Anh Le*, Tien Ngoc Luu, Quan Pham, Tung Pham, Hung H Bui</p>
+          <p class="venue">Under review at ICLR 2027</p>
+          <p>Keeping earlier partial solutions available lets search recover from a poor intermediate score within a fixed compute budget.</p>
+        </article>
+        <article>
+          <h3><a href="https://openreview.net/forum?id=YwzGGotBWD">Nash Credit Routing for Optimizing Responses Beyond GRPO</a></h3>
+          <p class="authors">Duc Anh Le*, <strong>Dao Tran*</strong>, Dinh Phung, Tung Pham</p>
+          <p class="venue">Under review at ICLR 2027</p>
+          <p>A constrained update redistributes credit when several common successes would otherwise drown out a rarer solution.</p>
+        </article>
+        <article>
+          <h3><a href="https://openreview.net/forum?id=3ugQho99no">Gradient-Space Diversity as Credit Assignment for Post-Training Large Language Models</a></h3>
+          <p class="authors">Dung Huu Nguyen*, <strong>Dao Tran*</strong>, Quan Pham, Tung Pham</p>
+          <p class="venue">Under review at ICLR 2027</p>
+          <p>Measuring how each verified response changes the training gradient helps preserve strategies that improve the chance of solving a problem across several attempts.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
