@@ -49,8 +49,8 @@
             <p>Built an agentic Real2Sim2Real pipeline (distilling scene-construction skills from a frontier VLM so lightweight agents reconstruct robot-anchored 3D physics twins from scarce real clips). Feeding simulated optical-flow and 3D motion-warped noise into an action-conditioned video world model improves rollout fidelity over state-of-the-art open-source world models on AgiBot-128, enabling safe imagined trajectory evaluation and search before physical execution.</p>
           </details>
           <details class="method">
-            <summary>Lookahead Teaching for Robot Policies</summary>
-            <p>I evaluate teacher and student action chunks from the same state in a learned world model, using the current student policy’s continuation value for both. A teacher proposal is eligible only if its lower action-value bound is at least the upper bound on the student’s state value. Among eligible proposals, a minimax selector maximizes the worst-case gain over the sampled student action. It transfers a bounded fraction of probability to the selected proposal only if that gain is positive. I fit the resulting target distribution by velocity regression on the original flow paths and their minimum-energy deformations to the selected actions.</p>
+            <summary>Selective Action Transfer for Robot Policy Improvement</summary>
+            <p>The value of a teacher’s proposed action sequence depends on how well the student can continue from the resulting state. A learned world model evaluates teacher and student sequences from the same starting state, with the student policy governing subsequent actions. After accounting for prediction error, a teacher sequence must outperform the student’s sampled sequence and at least match the student’s expected return from that state. The flow policy learns accepted corrections by redirecting a fraction of its action-generation paths to the selected sequences.</p>
           </details>
         </div>
       </section>
