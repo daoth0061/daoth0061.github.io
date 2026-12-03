@@ -9,80 +9,92 @@
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <nav aria-label="Primary">
-      <a class="brand" href="#top">Dao Tran</a>
-      <a href="#research">Research</a>
-      <a href="#papers">Papers</a>
-      <a class="nav-cv" href="assets/Dao_Tran_CV.pdf">CV <small>PDF</small></a>
-    </nav>
-  </header>
-  <div class="layout">
-    <aside aria-label="Researcher profile">
+  <a class="skip" href="#main">Skip to research</a>
+  <div class="page">
+    <header class="profile">
+      <div class="profile-copy">
+        <h1>Dao Tran <span>(Dao Tran Huu)</span></h1>
+        <p class="location">Hanoi, Vietnam</p>
+        <p>I am an <strong>AI Research Resident at Qualcomm AI Research</strong>, working with Dr. Hung Bui, Prof. Dinh Phung, Dr. Tung Pham, and Dr. Quan Pham. I am applying for <strong>Fall 2027 Ph.D. programs in Robotics and Physical AI</strong>.</p>
+        <div class="contacts">
+          <a class="cv-link" href="assets/Dao_Tran_CV.pdf">Curriculum vitae <span>(PDF)</span></a>
+          <a href="mailto:tranhuudao08@gmail.com">tranhuudao08@gmail.com</a>
+          <a href="https://openreview.net/profile?id=~Dao_Tran1">OpenReview</a>
+        </div>
+      </div>
       <img class="portrait" src="assets/dao-tran.jpg" width="354" height="472" alt="Portrait of Dao Tran">
-      <h1>Dao Tran <span>(Dao Tran Huu)</span></h1>
-      <p class="role">AI Research Resident<br><strong>Qualcomm AI Research</strong></p>
-      <p class="location">Hanoi, Vietnam</p>
-      <a class="cv-button" href="assets/Dao_Tran_CV.pdf">Curriculum vitae <small>PDF</small></a>
-      <a class="profile-link" href="mailto:tranhuudao08@gmail.com">tranhuudao08@gmail.com</a>
-      <a class="profile-link" href="https://openreview.net/profile?id=~Dao_Tran1">OpenReview</a>
-    </aside>
+    </header>
+    <nav class="contents" aria-label="Page sections">
+      <a href="#research">Research</a>
+      <a href="#robotics">Robotics</a>
+      <a href="#papers">Papers</a>
+      <a href="#background">Background</a>
+      <a class="nav-cv" href="assets/Dao_Tran_CV.pdf" aria-label="Curriculum vitae (PDF)">CV <span>(PDF)</span></a>
+    </nav>
     <main id="main">
       <section id="research" aria-labelledby="research-title">
-        <h2 id="research-title"><span class="section-label">Research Direction</span>Test-Time Scaling &amp; RL Post-Training → Physical AI &amp; Robot Learning</h2>
-        <p>I am an <strong>AI Research Resident at Qualcomm AI Research</strong>, working with Dr. Hung Bui, Prof. Dinh Phung, Dr. Tung Pham, and Dr. Quan Pham. I am applying for <strong>Fall 2027 Ph.D. programs in Robotics and Physical AI</strong>.</p>
-        <p>My research develops principled <strong>Test-Time Scaling (TTS)</strong> and <strong>Reinforcement Learning (RL) Post-Training</strong> algorithms and transfers them to <strong>Robot Learning</strong>. Bringing intelligence into the physical world requires embodied agents that can search and evaluate multi-step trajectories safely before physical execution, and post-train control policies from scarce real demonstrations and imperfect teachers without collapsing behavioral diversity.</p>
+        <h2 id="research-title">Research Direction</h2>
+        <div class="section-body">
+          <h3>Test-Time Scaling &amp; RL Post-Training → Physical AI &amp; Robot Learning</h3>
+          <p>My research develops principled <strong>Test-Time Scaling (TTS)</strong> and <strong>Reinforcement Learning (RL) Post-Training</strong> algorithms and transfers them to <strong>Robot Learning</strong>. Bringing intelligence into the physical world requires embodied agents that can search and evaluate multi-step trajectories safely before physical execution, and post-train control policies from scarce real demonstrations and imperfect teachers without collapsing behavioral diversity.</p>
+        </div>
       </section>
       <section id="robotics" aria-labelledby="robotics-title">
-        <h2 id="robotics-title"><span class="section-label">Ongoing Robotics Project</span>Adapting VLA Policies via World Models &amp; RL</h2>
-        <p>At Qualcomm AI Research, I am working on a unified pipeline to adapt a lightweight flow-matching Vision-Language-Action (VLA) policy (<math aria-label="pi subscript 0.5"><msub><mi>π</mi><mn>0.5</mn></msub></math>, 3.3B) to unseen physical environments using only a small set of real demonstrations:</p>
-        <ul>
-          <li><strong>Real2Sim2Real World Modeling &amp; Embodied Test-Time Scaling:</strong> Built an agentic Real2Sim2Real pipeline (distilling scene-construction skills from a frontier VLM so lightweight agents reconstruct robot-anchored 3D physics twins from scarce real clips). Feeding simulated optical-flow and 3D motion-warped noise into an action-conditioned video world model improves rollout fidelity over state-of-the-art open-source world models on AgiBot-128, enabling safe imagined trajectory evaluation and search before physical execution.</li>
-          <li><strong>Imperfect-Teacher RL Post-Training (Counterfactual Bridge Policy Iteration — CBPI):</strong> Derived a safe flow-policy RL algorithm that evaluates candidate action chunks from a larger yet imperfect teacher (e.g., a 7B teacher VLA or VLM agent) via branched world-model lookaheads scored by student-continuation value, selects improvements via a conservative minimax selector that provably prevents negative-advantage mass increase, and deforms recorded student flow paths (<math aria-label="Y subscript tau equals X subscript tau plus tau delta"><msub><mi>Y</mi><mi>τ</mi></msub><mo>=</mo><msub><mi>X</mi><mi>τ</mi></msub><mo>+</mo><mi>τ</mi><mi>Δ</mi></math>) via a minimum-energy velocity-regression bridge—substantially improving policy success rates.</li>
-        </ul>
+        <h2 id="robotics-title">Ongoing Robotics Project</h2>
+        <div class="section-body">
+          <h3>Adapting VLA Policies via World Models &amp; RL</h3>
+          <p>At Qualcomm AI Research, I am working on a unified pipeline to adapt a lightweight flow-matching Vision-Language-Action (VLA) policy (<math aria-label="pi subscript 0.5"><msub><mi>π</mi><mn>0.5</mn></msub></math>, 3.3B) to unseen physical environments using only a small set of real demonstrations:</p>
+          <details class="method">
+            <summary>Real2Sim2Real World Modeling &amp; Embodied Test-Time Scaling</summary>
+            <p>Built an agentic Real2Sim2Real pipeline (distilling scene-construction skills from a frontier VLM so lightweight agents reconstruct robot-anchored 3D physics twins from scarce real clips). Feeding simulated optical-flow and 3D motion-warped noise into an action-conditioned video world model improves rollout fidelity over state-of-the-art open-source world models on AgiBot-128, enabling safe imagined trajectory evaluation and search before physical execution.</p>
+          </details>
+          <details class="method">
+            <summary>Imperfect-Teacher RL Post-Training (Counterfactual Bridge Policy Iteration — CBPI)</summary>
+            <p>Derived a safe flow-policy RL algorithm that evaluates candidate action chunks from a larger yet imperfect teacher (e.g., a 7B teacher VLA or VLM agent) via branched world-model lookaheads scored by student-continuation value, selects improvements via a conservative minimax selector that provably prevents negative-advantage mass increase, and deforms recorded student flow paths (<math aria-label="Y subscript tau equals X subscript tau plus tau delta"><msub><mi>Y</mi><mi>τ</mi></msub><mo>=</mo><msub><mi>X</mi><mi>τ</mi></msub><mo>+</mo><mi>τ</mi><mi>Δ</mi></math>) via a minimum-energy velocity-regression bridge—substantially improving policy success rates.</p>
+          </details>
+        </div>
       </section>
       <section id="papers" aria-labelledby="papers-title">
         <h2 id="papers-title">Research Papers</h2>
-        <p class="legend"><em>All accepted and under-review papers are unified below (<code>*</code> denotes equal contribution; reference: ICLR 2026 acceptance rate was 27.4%).</em></p>
-        <article>
-          <h3>BRIDGE: Invariant Segment Rejuvenation for Diverse Diffusion Test-Time Scaling</h3>
-          <p class="paper-topic">Test-Time Scaling</p>
-          <p class="authors"><strong>Dao Tran</strong>, Khoat Than</p>
-          <p class="venue"><em>AAAI Conference on Artificial Intelligence (<strong>AAAI 2027</strong>), Main Technical Track — <strong>Accepted</strong></em></p>
-          <p>Separates particle test-time scaling into killed Feynman–Kac selection with Sinkhorn optimal-transport resurrection (<code>OT-QSMC</code>) and invariant pCN–Metropolis–Hastings segment rejuvenation (<code>BRIDGE</code>), substantially reducing lineage collapse while boosting quality and diversity across image and language diffusion.</p>
-        </article>
-        <article>
-          <h3><a href="https://openreview.net/forum?id=BYc0nnzEwy">Beyond the Frontier: Stochastic Backtracking for Efficient Test-Time Scaling</a></h3>
-          <p class="paper-topic">Test-Time Scaling</p>
-          <p class="authors"><strong>Dao Tran</strong>*, Duc Anh Le*, Tien Ngoc Luu, Quan Pham, Tung Pham, Hung H. Bui</p>
-          <p class="venue"><em>Under review at <strong>ICLR 2027</strong> — Avg. Rating: <strong>3.0 (Top 3.7%–14.9%)</strong></em></p>
-          <p>Replaces irreversible frontier-only pruning with persistent-pool stochastic backtracking (<code>Subpool Selection</code> and <code>Power Backtrack SMC</code>) paired with prefix-sharing KV-cache management, achieving the strongest accuracy-per-compute trade-off under noisy process verifiers.</p>
-        </article>
-        <article>
-          <h3><a href="https://openreview.net/forum?id=YwzGGotBWD">Nash Credit Routing for Optimizing Responses Beyond GRPO</a></h3>
-          <p class="paper-topic">RL Post-Training</p>
-          <p class="authors">Duc Anh Le*, <strong>Dao Tran</strong>*, Dinh Phung, Tung Pham</p>
-          <p class="venue"><em>Under review at <strong>ICLR 2027</strong> — Avg. Rating: <strong>3.0 (Top 3.7%–14.9%)</strong></em></p>
-          <p>Formulates RL credit reallocation via collision-minimized weighted Nash welfare and selective failed-segment refunds under first-order likelihood-protection constraints, provably maximizing worst-case alignment over a KL neighborhood of unseen distributions.</p>
-        </article>
-        <article>
-          <h3><a href="https://openreview.net/forum?id=3ugQho99no">Gradient-Space Diversity as Credit Assignment for Post-Training Large Language Models</a></h3>
-          <p class="paper-topic">RL Post-Training</p>
-          <p class="authors">Dung Huu Nguyen*, <strong>Dao Tran</strong>*, Quan Pham, Tung Pham</p>
-          <p class="venue"><em>Under review at <strong>ICLR 2027</strong> — Avg. Rating: <strong>2.67 (Top 16.0%–29.1%)</strong></em></p>
-          <p>Introduces <code>GraDiC</code>, differentiating an order-2 gradient Vendi Score over truncated intermediate transformer-layer gradients to assign closed-form diversity credit, mitigating RL mode collapse and boosting Pass@128 by up to +20.0% at <math aria-label="1.116 times"><mn>1.116</mn><mo>×</mo></math> GRPO runtime.</p>
-        </article>
+        <div class="section-body">
+          <p class="legend"><em>All accepted and under-review papers are unified below (<code>*</code> denotes equal contribution; reference: ICLR 2026 acceptance rate was 27.4%).</em></p>
+          <article>
+            <h3>BRIDGE: Invariant Segment Rejuvenation for Diverse Diffusion Test-Time Scaling</h3>
+            <p class="authors"><strong>Dao Tran</strong>, Khoat Than</p>
+            <p class="venue"><em>AAAI Conference on Artificial Intelligence (<strong>AAAI 2027</strong>), Main Technical Track — <strong>Accepted</strong></em></p>
+            <p class="paper-description"><i class="paper-topic">Test-Time Scaling.</i> Separates particle test-time scaling into killed Feynman–Kac selection with Sinkhorn optimal-transport resurrection (<code>OT-QSMC</code>) and invariant pCN–Metropolis–Hastings segment rejuvenation (<code>BRIDGE</code>), substantially reducing lineage collapse while boosting quality and diversity across image and language diffusion.</p>
+          </article>
+          <article>
+            <h3><a href="https://openreview.net/forum?id=BYc0nnzEwy">Beyond the Frontier: Stochastic Backtracking for Efficient Test-Time Scaling</a></h3>
+            <p class="authors"><strong>Dao Tran</strong>*, Duc Anh Le*, Tien Ngoc Luu, Quan Pham, Tung Pham, Hung H. Bui</p>
+            <p class="venue"><em>Under review at <strong>ICLR 2027</strong> — Avg. Rating: <strong>3.0 (Top 3.7%–14.9%)</strong></em></p>
+            <p class="paper-description"><i class="paper-topic">Test-Time Scaling.</i> Replaces irreversible frontier-only pruning with persistent-pool stochastic backtracking (<code>Subpool Selection</code> and <code>Power Backtrack SMC</code>) paired with prefix-sharing KV-cache management, achieving the strongest accuracy-per-compute trade-off under noisy process verifiers.</p>
+          </article>
+          <article>
+            <h3><a href="https://openreview.net/forum?id=YwzGGotBWD">Nash Credit Routing for Optimizing Responses Beyond GRPO</a></h3>
+            <p class="authors">Duc Anh Le*, <strong>Dao Tran</strong>*, Dinh Phung, Tung Pham</p>
+            <p class="venue"><em>Under review at <strong>ICLR 2027</strong> — Avg. Rating: <strong>3.0 (Top 3.7%–14.9%)</strong></em></p>
+            <p class="paper-description"><i class="paper-topic">RL Post-Training.</i> Formulates RL credit reallocation via collision-minimized weighted Nash welfare and selective failed-segment refunds under first-order likelihood-protection constraints, provably maximizing worst-case alignment over a KL neighborhood of unseen distributions.</p>
+          </article>
+          <article>
+            <h3><a href="https://openreview.net/forum?id=3ugQho99no">Gradient-Space Diversity as Credit Assignment for Post-Training Large Language Models</a></h3>
+            <p class="authors">Dung Huu Nguyen*, <strong>Dao Tran</strong>*, Quan Pham, Tung Pham</p>
+            <p class="venue"><em>Under review at <strong>ICLR 2027</strong> — Avg. Rating: <strong>2.67 (Top 16.0%–29.1%)</strong></em></p>
+            <p class="paper-description"><i class="paper-topic">RL Post-Training.</i> Introduces <code>GraDiC</code>, differentiating an order-2 gradient Vendi Score over truncated intermediate transformer-layer gradients to assign closed-form diversity credit, mitigating RL mode collapse and boosting Pass@128 by up to +20.0% at <math aria-label="1.116 times"><mn>1.116</mn><mo>×</mo></math> GRPO runtime.</p>
+          </article>
+        </div>
       </section>
       <section id="background" aria-labelledby="background-title">
         <h2 id="background-title">Background &amp; Honors</h2>
-        <ul>
-          <li><strong>AI Research Resident</strong>, Qualcomm AI Research, Hanoi (2025 – Present)</li>
-          <li><strong>Undergraduate Research Student</strong>, Machine Learning Lab, HUST (2024 – 2025) — Advised by Assoc. Prof. Khoat Than</li>
-          <li><strong>AI Engineer</strong>, Viettel, Hanoi (2024) — ControlNet + SDXL + Differential Diffusion Object Removal pipeline</li>
-          <li><strong>B.S. in Data Science and Artificial Intelligence</strong>, Hanoi University of Science and Technology (2022 – Mar 2027 Expected), <strong>GPA: 3.81 / 4.00</strong></li>
-          <li><strong>Third Prize</strong>, Vietnam National Olympiad in Mathematics (VMO), 2021 · <strong>IELTS 7.5</strong></li>
-        </ul>
+        <div class="section-body">
+          <ul>
+            <li><strong>AI Research Resident</strong>, Qualcomm AI Research, Hanoi (2025 – Present)</li>
+            <li><strong>Undergraduate Research Student</strong>, Machine Learning Lab, HUST (2024 – 2025) — Advised by Assoc. Prof. Khoat Than</li>
+            <li><strong>AI Engineer</strong>, Viettel, Hanoi (2024) — ControlNet + SDXL + Differential Diffusion Object Removal pipeline</li>
+            <li><strong>B.S. in Data Science and Artificial Intelligence</strong>, Hanoi University of Science and Technology (2022 – Mar 2027 Expected), <strong>GPA: 3.81 / 4.00</strong></li>
+            <li><strong>Third Prize</strong>, Vietnam National Olympiad in Mathematics (VMO), 2021 · <strong>IELTS 7.5</strong></li>
+          </ul>
+        </div>
       </section>
     </main>
   </div>
