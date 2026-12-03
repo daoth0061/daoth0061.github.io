@@ -50,7 +50,7 @@
           </details>
           <details class="method">
             <summary>Lookahead Teaching for Robot Policies</summary>
-            <p>A teacher’s move can beat an unlucky student sample and still leave the robot worse off than usual. I score both moves in a world model with the student in control afterward. Even allowing for model error, the teacher must beat the sampled move and meet the student’s usual return from that state. I then redirect some of the paths that turn noise into the student’s original action so they generate the accepted correction.</p>
+            <p>I evaluate teacher and student action chunks from the same state in a learned world model, using the current student policy’s continuation value for both. A teacher proposal is eligible only if its lower action-value bound is at least the upper bound on the student’s state value. Among eligible proposals, a minimax selector maximizes the worst-case gain over the sampled student action. It transfers a bounded fraction of probability to the selected proposal only if that gain is positive. I fit the resulting target distribution by velocity regression on the original flow paths and their minimum-energy deformations to the selected actions.</p>
           </details>
         </div>
       </section>
