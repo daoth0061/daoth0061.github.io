@@ -50,7 +50,7 @@
           </details>
           <details class="method">
             <summary>Selective Action Transfer for Robot Policy Improvement</summary>
-            <p>The value of a teacher’s proposed action sequence depends on how well the student can continue from the resulting state. A learned world model evaluates teacher and student sequences from the same starting state, with the student policy governing subsequent actions. After accounting for prediction error, a teacher sequence must outperform the student’s sampled sequence and at least match the student’s expected return from that state. The flow policy learns accepted corrections by redirecting a fraction of its action-generation paths to the selected sequences.</p>
+            <p>With only a few demonstrations from a new workspace, a robot has little evidence about other actions it could try. A stronger robot policy can suggest alternatives, though even this teacher can misjudge an unfamiliar scene. Our model of the workspace tests the teacher’s suggestion and the robot’s own choice from the same starting point. For each, it predicts how well the robot itself could finish the task. After accounting for uncertainty in those predictions, training favors a suggestion only if it improves on the robot’s choice and at least matches what the robot usually achieves from that starting point.</p>
           </details>
         </div>
       </section>
