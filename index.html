@@ -49,8 +49,8 @@
             <p>Built an agentic Real2Sim2Real pipeline (distilling scene-construction skills from a frontier VLM so lightweight agents reconstruct robot-anchored 3D physics twins from scarce real clips). Feeding simulated optical-flow and 3D motion-warped noise into an action-conditioned video world model improves rollout fidelity over state-of-the-art open-source world models on AgiBot-128, enabling safe imagined trajectory evaluation and search before physical execution.</p>
           </details>
           <details class="method">
-            <summary>Imperfect-Teacher RL Post-Training (Counterfactual Bridge Policy Iteration — CBPI)</summary>
-            <p>Derived a safe flow-policy RL algorithm that evaluates candidate action chunks from a larger yet imperfect teacher (e.g., a 7B teacher VLA or VLM agent) via branched world-model lookaheads scored by student-continuation value, selects improvements via a conservative minimax selector that provably prevents negative-advantage mass increase, and deforms recorded student flow paths (<math aria-label="Y subscript tau equals X subscript tau plus tau delta"><msub><mi>Y</mi><mi>τ</mi></msub><mo>=</mo><msub><mi>X</mi><mi>τ</mi></msub><mo>+</mo><mi>τ</mi><mi>Δ</mi></math>) via a minimum-energy velocity-regression bridge—substantially improving policy success rates.</p>
+            <summary>Lookahead Teaching for Robot Policies</summary>
+            <p>I use a world model to compare the robot’s next move with its teacher’s suggestion. The robot learns from the suggestion only when the model predicts a better chance of finishing the task on its own.</p>
           </details>
         </div>
       </section>
