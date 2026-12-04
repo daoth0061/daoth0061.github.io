@@ -50,7 +50,7 @@
           </details>
           <details class="method">
             <summary>Selective Action Transfer for Robot Policy Improvement</summary>
-            <p>When demonstrations are scarce, a stronger robot policy can serve as a teacher by suggesting actions a smaller policy rarely tries. Some suggestions require follow-up motions the student cannot perform reliably. Starting from the same camera images, our video model predicts what the robot would see after the teacher’s suggested motion and after the student’s own choice. The algorithm estimates how well the student could finish from each predicted scene. Training favors a teacher suggestion only if it improves on the student’s choice and at least matches the student’s usual performance from that starting point, even allowing for prediction error. This update increased the student policy’s task success rate on the RoboLab-120 benchmark.</p>
+            <p>When demonstrations are scarce, a stronger robot policy can suggest motions a smaller policy rarely tries. Even a strong teacher can recommend a motion that requires a follow-up the student has yet to learn. Starting from the same camera images, a video model predicts what the robot would see after each policy’s proposed motion. The training algorithm then estimates how well the student could finish from each predicted scene. After accounting for prediction error, training favors the teacher’s motion only if it improves on the student’s choice and at least matches what the student usually achieves from that starting point. This update increased the student policy’s task success rate on RoboLab-120.</p>
           </details>
         </div>
       </section>
