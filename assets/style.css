@@ -81,6 +81,22 @@ code { font: inherit; }
 article + article { margin-top: 1.1rem; }
 article h3 a { text-decoration: none; }
 article h3 a:hover { text-decoration: underline; }
+.paper-pdf {
+  position: relative;
+  padding: .38rem .1rem .38rem 1rem;
+  vertical-align: .08em;
+  font: 600 .7rem/1 var(--sans);
+  letter-spacing: .045em;
+  white-space: nowrap;
+}
+.paper-pdf img {
+  position: absolute;
+  top: 50%;
+  left: .1rem;
+  width: .7rem;
+  height: auto;
+  transform: translateY(-50%);
+}
 .authors { font-size: .92rem; line-height: 1.4; margin-top: .15rem; }
 .venue { font: .86rem/1.5 var(--sans); margin-top: .1rem; }
 .venue em { font-style: normal; }
