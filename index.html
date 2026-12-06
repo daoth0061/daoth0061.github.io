@@ -18,7 +18,8 @@
         <p>I am an <strong>AI Research Resident at Qualcomm AI Research</strong>. My mentor is <a href="https://scholar.google.com/citations?user=KcUuEKsAAAAJ&amp;hl=en">Dr. Tung Pham</a>. At Qualcomm, I have the privilege of working with <a href="https://scholar.google.com/citations?user=mDLwSZAAAAAJ">Dr. Hung Bui</a> (VP of Technology), <a href="https://scholar.google.com.vn/citations?user=OtA9SwIAAAAJ&amp;hl=vi">Prof. Dinh Phung</a>, and <a href="https://scholar.google.com/citations?user=AzzJssIAAAAJ">Dr. Quan Pham</a>. I am applying for <strong>Fall 2027 Ph.D. programs in Robotics and Physical AI</strong>.</p>
         <div class="contacts">
           <a class="cv-link" href="assets/Dao_Tran_CV.pdf">Curriculum vitae <span>(PDF)</span></a>
-          <a href="mailto:tranhuudao08@gmail.com">gmail</a>
+          <a href="mailto:tranhuudao08@gmail.com">Email</a>
+          <a href="https://github.com/daoth0061">GitHub</a>
           <a href="https://openreview.net/profile?id=~Dao_Tran1">OpenReview</a>
         </div>
       </div>
@@ -50,7 +51,7 @@
           </details>
           <details class="method">
             <summary>Selective Action Transfer for Robot Policy Improvement</summary>
-            <p>When demonstrations are scarce, a stronger robot policy can suggest motions a smaller policy rarely tries. Even a strong teacher can recommend a motion that requires a follow-up the student has yet to learn. Starting from the same camera images, a video model predicts what the robot would see after each policy’s proposed motion. The training algorithm then estimates how well the student could finish from each predicted scene. After accounting for prediction error, training favors the teacher’s motion only if it improves on the student’s choice and at least matches what the student usually achieves from that starting point. This update increased the student policy’s task success rate on RoboLab-120.</p>
+            <p>When demonstrations are scarce, a stronger teacher can propose motions the <math aria-label="pi subscript 0.5"><msub><mi>π</mi><mn>0.5</mn></msub></math> student rarely tries, yet simple behavior cloning on teacher actions fails for two reasons: the teacher itself is imperfect (even when outperforming the student, its success rate can remain low, e.g., below 50%), and a teacher motion may require follow-up skills the student has not learned. Starting from the same camera observations, our adapted action-conditioned world model predicts what the robot would see after each policy’s proposed motion and estimates how well the student could finish from each predicted scene. Accounting for prediction uncertainty, training shifts a bounded fraction of the student’s flow paths toward the teacher’s motion only when it improves on the student’s choice and at least matches what the student usually achieves from that starting scene—substantially increasing task success rates on RoboLab-120 over both the base student and behavior cloning on the teacher.</p>
           </details>
         </div>
       </section>
